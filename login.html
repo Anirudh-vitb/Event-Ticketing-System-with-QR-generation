@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventTick | Log In</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="center-layout">
+    <!-- Background Decor -->
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+
+    <nav class="glass-nav">
+        <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit;">Event<span>Tick</span></a></div>
+    </nav>
+
+    <main class="auth-container">
+        <div class="glass-card auth-card">
+            <h2>Welcome Back</h2>
+            <p>Log in to view your tickets and book more.</p>
+            
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" required placeholder="••••••••">
+                </div>
+                <div class="form-group" style="display: flex; gap: 1.5rem; justify-content: center; margin-bottom: 1.5rem;">
+                    <label style="display:flex; align-items:center; gap:0.5rem; cursor:pointer;"><input type="radio" name="role" value="user" checked> User</label>
+                    <label style="display:flex; align-items:center; gap:0.5rem; cursor:pointer;"><input type="radio" name="role" value="admin"> Admin</label>
+                </div>
+                <!-- Error container -->
+                <p id="login-error" style="color:#ef4444; font-size: 0.9rem; margin-top:5px; display:none;">Invalid credentials</p>
+
+                <button type="submit" class="btn btn-primary btn-block">Log In</button>
+            </form>
+            <p class="auth-footer">New to EventTick? <a href="signup.html">Create an account</a></p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

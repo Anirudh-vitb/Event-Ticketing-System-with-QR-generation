@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventTick | Your Ticket</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- QR Code Library CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body class="center-layout">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-3"></div>
+
+    <nav class="glass-nav">
+        <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit;">Event<span>Tick</span></a></div>
+        <div class="nav-links">
+            <a href="index.html" class="btn btn-outline" style="padding: 0.5rem 1rem;">Back to Events</a>
+        </div>
+    </nav>
+
+    <main class="ticket-container">
+        <div class="glass-card ticket-card" id="ticket-display" style="display:none;">
+            <div class="ticket-header">
+                <h2>Booking Confirmed!</h2>
+                <p>Present this QR code at the entrance.</p>
+            </div>
+            
+            <div class="ticket-body">
+                <div class="event-details">
+                    <h3 id="ticket-event-name" class="gradient-text">Event Name</h3>
+                    <p><strong>Date:</strong> <span id="ticket-event-date">Oct 15, 2026</span></p>
+                    <p><strong>Location:</strong> <span id="ticket-event-location">Stadium</span></p>
+                    <p><strong>Attendee:</strong> <span id="ticket-user-name">John Doe</span></p>
+                    <p><strong>Ticket ID:</strong> <span id="ticket-id" style="font-family:monospace; color:var(--primary);">#TICK-1234</span></p>
+                </div>
+                
+                <div class="qr-container">
+                    <div id="qrcode"></div>
+                    <p class="qr-hint">Scan to verify</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="no-ticket-message" style="display:none; text-align:center;">
+            <h2>No Ticket Found</h2>
+            <p>You haven't booked a recent ticket or your session expired.</p>
+            <a href="index.html" class="btn btn-primary" style="margin-top:1rem;">Browse Events</a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

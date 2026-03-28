@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventTick | Admin Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body style="min-height: 100vh; display: flex; flex-direction: column;">
+    <!-- Background Decor -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-3"></div>
+
+    <nav class="glass-nav">
+        <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit;">Event<span>Tick</span> <span style="font-size: 0.8em; color: var(--text-muted); font-weight: 400;">Admin</span></a></div>
+        <div class="nav-links">
+            <a href="index.html" class="btn btn-outline" style="padding: 0.5rem 1rem;">View Live Site</a>
+        </div>
+    </nav>
+
+    <main class="container" style="max-width: 900px; padding-top: 2rem;">
+        
+        <div style="display: flex; flex-direction: column; gap: 2rem;">
+            <!-- Form Section -->
+            <section class="glass-card" style="padding: 2.5rem; border-top: 4px solid var(--primary);">
+                <h2 style="margin-bottom: 1.5rem; font-size: 1.5rem;">Add New Event</h2>
+                <form id="admin-add-form" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>Event Title</label>
+                        <input type="text" id="add-title" required placeholder="e.g. Summer Music Fest">
+                    </div>
+                    
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>Date & Time</label>
+                        <input type="text" id="add-date" required placeholder="e.g. Aug 15, 2027">
+                    </div>
+                    
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>Location</label>
+                        <input type="text" id="add-location" required placeholder="e.g. Central Park">
+                    </div>
+                    
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>Price (₹)</label>
+                        <input type="text" id="add-price" required placeholder="e.g. ₹2,000 or Free">
+                    </div>
+                    
+                    <div class="form-group" style="grid-column: 1 / -1; margin-bottom: 0;">
+                        <label>Image URL</label>
+                        <input type="url" id="add-image" required placeholder="https://images.unsplash.com/... (Image URL)">
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="grid-column: 1 / -1; margin-top: 0.5rem; font-size: 1.1rem; padding: 1rem;">
+                        Create Event
+                    </button>
+                    
+                </form>
+            </section>
+
+            <!-- Table Section -->
+            <section class="glass-card" style="padding: 2.5rem;">
+                <h2 style="margin-bottom: 1.5rem; font-size: 1.5rem;">Manage Existing Events</h2>
+                <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                        <thead>
+                            <tr style="border-bottom: 1px solid var(--glass-border); color: var(--text-muted);">
+                                <th style="padding: 1rem 0; width: 80px;">Image</th>
+                                <th style="padding: 1rem 0;">Event Details</th>
+                                <th style="padding: 1rem 0;">Location / Date</th>
+                                <th style="padding: 1rem 0;">Price</th>
+                                <th style="padding: 1rem 0; text-align: right;">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-events-list">
+                            <!-- Rendered via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
